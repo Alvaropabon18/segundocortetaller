@@ -1,0 +1,58 @@
+import { Equipos, Jugadores } from "./mundial.model"
+
+export const equipos: Equipos[] = [{
+    id: 1,
+    pais: "italia",
+    confederacion: "uefa",
+    escudo: "https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FSelecci%25C3%25B3n_de_f%25C3%25BAtbol_de_Italia&psig=AOvVaw1bZNVnLjmXn0pta4kX_P_9&ust=1761193516599000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCPC01-76tpADFQAAAAAdAAAAABAE",
+    veces_campeon: 2,
+    jugadores: [1],
+},
+{
+    id: 2,
+    pais: "australia",
+    confederacion: "OFC",
+    escudo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Australia_national_football_team_badge.svg/250px-Australia_national_football_team_badge.svg.png",
+    veces_campeon: 3,
+    jugadores: [2],
+},
+{
+    id: 3,
+    pais: "uruguay",
+    confederacion: "conmebol",
+    escudo: "https://static.wikia.nocookie.net/futbol/images/3/3a/Escudo_Uruguay_2.png/revision/latest?cb=20220416034526",
+    veces_campeon: 2,
+    jugadores: [3],
+},
+]
+export const jugadores: Jugadores[] = [{
+    id: 1,
+    nombre: "Di lorenzo",
+    edad: 27,
+    equipo: 1,
+    link_jugador: "https://s.hs-data.com/bilder/spieler/gross/187907.jpg",
+    dribling: 98,
+    velocidad: 85,
+    regate: 80,
+},
+{
+    id: 2,
+    nombre: "max balard",
+    edad: 25,
+    equipo: 2,
+    link_jugador: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdAyX52zyQY3C6ZsiM0aiWRsUr62Y2NkjrqQ&s",
+    dribling: 88,
+    velocidad: 74,
+    regate: 82,
+},
+{
+    id: 3,
+    nombre: "darwin nuñez",
+    edad: 26,
+    equipo: 3,
+    link_jugador: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg/250px-Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg",
+    dribling: 74,
+    velocidad: 69,
+    regate: 77,
+},
+]
